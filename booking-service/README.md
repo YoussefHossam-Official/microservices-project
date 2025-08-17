@@ -1,0 +1,3 @@
+# booking-service
+
+Microservice standalone.

@@ -1,0 +1,3 @@
+# notification-service
+
+Microservice standalone.
